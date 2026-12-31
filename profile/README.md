@@ -9,4 +9,4 @@ FramePrime develops AI-powered video production workflows for creators and teams
 
 Explore our public repositories for product documentation, examples, engineering principles, verified production evidence, public specifications, and release history.
 
-The public repositories are documentation and showcases, not the production source code. See the [repository notice](https://github.com/frameprime/frameprime-showcase/blob/main/NOTICE.md) for publication scope and rights.
+The public repositories are documentation and showcases, not the production source code. See the [repository notice](https://github.com/frameprime/showcase/blob/main/NOTICE.md) for publication scope and rights.
